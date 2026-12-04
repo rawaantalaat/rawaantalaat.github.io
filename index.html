@@ -1,0 +1,424 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="description" content="Portfolio of Rawaan Hussien — Regional Communications Manager at GIG Gulf, Dubai. Internal and external communications, media relations, events and CSR across the UAE, Bahrain, Qatar and Oman." />
+    <link rel="icon" href="data:," />
+    <title>Rawaan Hussien — Regional Communications Manager</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --bg: #FFFFFF;
+        --surface: #F1EAD2;
+        --ink: #213F84;
+        --ink-soft: #365194;
+        --muted: #365194;
+        --line: #C3A97E;
+        --accent: #C3A97E;
+        --accent-ink: #213F84;
+        --deep: #213F84;
+        --deep-ink: #F5F5DD;
+        --deep-soft: #ADD8E7;
+        --sky: #ADD8E7;
+        --chip-bg: #ADD8E7;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #FFFFFF;
+          --surface: #F1EAD2;
+          --ink: #213F84;
+          --ink-soft: #365194;
+          --muted: #365194;
+          --line: #C3A97E;
+          --accent: #C3A97E;
+          --accent-ink: #213F84;
+          --deep: #213F84;
+          --deep-ink: #F5F5DD;
+          --deep-soft: #ADD8E7;
+          --sky: #ADD8E7;
+          --chip-bg: #ADD8E7;
+        }
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "Source Sans 3", system-ui, -apple-system, "Segoe UI", sans-serif;
+        font-size: 17px;
+        line-height: 1.6;
+        -webkit-font-smoothing: antialiased;
+      }
+      a { color: var(--accent-ink); }
+      .wrap { max-width: 1020px; margin: 0 auto; padding: 0 22px; }
+
+      /* ---------- Hero ---------- */
+      .hero { background: var(--deep); color: var(--deep-ink); }
+      .hero-inner { padding-top: 56px; }
+      .hero h1 {
+        font-family: "Source Serif 4", Georgia, serif;
+        font-size: clamp(2.5rem, 7vw, 4rem);
+        line-height: 1.05;
+        font-weight: 600;
+        margin: 0 0 10px;
+        letter-spacing: -0.01em;
+      }
+      .hero .role {
+        font-size: clamp(1.1rem, 3vw, 1.35rem);
+        font-weight: 600;
+        color: var(--sky);
+        margin: 0 0 18px;
+      }
+      .hero .lede { max-width: 640px; color: var(--deep-soft); margin: 0 0 28px; font-size: 1.05rem; }
+      .contact-row { display: flex; flex-wrap: wrap; gap: 10px; padding-bottom: 34px; }
+      .contact-row a {
+        display: inline-flex; align-items: center; gap: 8px;
+        min-height: 44px; padding: 8px 18px;
+        border: 1px solid rgba(245,245,221,.45);
+        border-radius: 999px;
+        color: var(--deep-ink); text-decoration: none; font-weight: 600; font-size: .95rem;
+      }
+      .contact-row a.primary { background: var(--sky); border-color: var(--sky); color: var(--deep); }
+      .contact-row a:hover { border-color: var(--sky); }
+      .contact-row a.primary:hover { background: #F5F5DD; }
+
+      /* ---------- Stats ---------- */
+      .stats {
+        display: grid; grid-template-columns: repeat(4, 1fr);
+        gap: 1px; background: var(--line);
+        border: 1px solid var(--line); border-radius: 10px; overflow: hidden;
+        margin: 40px 0 8px;
+      }
+      .stat { background: var(--surface); padding: 20px 18px; }
+      .stat .num {
+        font-family: "Source Serif 4", Georgia, serif;
+        font-size: 1.9rem; font-weight: 700; line-height: 1.1; color: var(--ink);
+      }
+      .stat .lbl { color: var(--muted); font-size: .9rem; margin-top: 4px; line-height: 1.4; }
+
+      /* ---------- Sections ---------- */
+      section { padding: 44px 0 8px; }
+      h2 {
+        font-family: "Source Serif 4", Georgia, serif;
+        font-size: 1.75rem; font-weight: 600; margin: 0 0 6px; letter-spacing: -0.01em;
+      }
+      .section-intro { color: var(--ink-soft); max-width: 680px; margin: 0 0 26px; }
+      h3 { font-size: 1.12rem; font-weight: 700; margin: 0 0 4px; }
+
+      .case {
+        background: var(--surface); border: 1px solid var(--line); border-radius: 10px;
+        padding: 26px 28px; margin-bottom: 18px;
+      }
+      .case .sub { color: var(--muted); font-size: .95rem; margin: 0 0 12px; }
+      .case p { margin: 0 0 10px; color: var(--ink-soft); }
+      .case p:last-child { margin-bottom: 0; }
+      .result {
+        display: flex; gap: 12px; align-items: flex-start;
+        background: var(--chip-bg); border-radius: 8px; padding: 14px 16px; margin-top: 14px;
+      }
+      .result .big {
+        font-family: "Source Serif 4", Georgia, serif;
+        font-size: 1.55rem; font-weight: 700; white-space: nowrap; color: var(--ink); line-height: 1.2;
+      }
+      .result .txt { font-size: .95rem; color: var(--ink-soft); }
+
+      /* ---------- Work links ---------- */
+      .work-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+      .work-group { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 22px 24px; }
+      .work-group.wide { grid-column: 1 / -1; }
+      .work-group h3 { margin-bottom: 10px; }
+      .work-group ul { list-style: none; margin: 0; padding: 0; }
+      .work-group li { border-top: 1px solid var(--line); }
+      .work-group li:first-child { border-top: none; }
+      .work-group a {
+        display: flex; justify-content: space-between; align-items: center; gap: 12px;
+        min-height: 44px; padding: 9px 2px;
+        color: var(--ink); text-decoration: none; font-weight: 500;
+      }
+      .work-group a:hover { color: var(--accent-ink); }
+      .work-group a .arrow { color: var(--accent); font-weight: 700; flex: none; }
+      .cols { columns: 2; column-gap: 36px; }
+      .cols li { break-inside: avoid; }
+
+      /* ---------- Experience ---------- */
+      .job { display: grid; grid-template-columns: 170px 1fr; gap: 6px 26px; padding: 20px 0; border-top: 1px solid var(--line); }
+      .job:first-of-type { border-top: none; }
+      .job .when { color: var(--muted); font-size: .92rem; font-weight: 600; padding-top: 3px; }
+      .job h3 { margin-bottom: 0; }
+      .job .org { color: var(--accent-ink); font-weight: 600; font-size: .98rem; }
+      .job p { margin: 6px 0 0; color: var(--ink-soft); }
+
+      /* ---------- Skills ---------- */
+      .skills-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+      .skill-box { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 22px 24px; }
+      .skill-box h3 { margin-bottom: 12px; }
+      .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+      .chip { background: var(--chip-bg); border-radius: 999px; padding: 5px 13px; font-size: .9rem; font-weight: 500; }
+      .skill-box ul { margin: 0; padding-left: 18px; color: var(--ink-soft); }
+      .skill-box li { margin-bottom: 4px; }
+
+      /* ---------- Footer ---------- */
+      footer { background: var(--deep); color: var(--deep-ink); margin-top: 56px; }
+      .footer-inner { padding-top: 44px; padding-bottom: 48px; }
+      footer h2 { color: var(--deep-ink); }
+      footer p { color: var(--deep-soft); max-width: 560px; margin: 0 0 22px; }
+
+      @media (max-width: 760px) {
+        .stats { grid-template-columns: 1fr 1fr; }
+        .work-grid, .skills-grid { grid-template-columns: 1fr; }
+        .cols { columns: 1; }
+        .job { grid-template-columns: 1fr; gap: 2px; }
+        .case { padding: 22px 20px; }
+        .result { flex-direction: column; gap: 2px; }
+      }
+    </style>
+  </head>
+  <body>
+
+    <header class="hero">
+      <div class="wrap hero-inner">
+        <h1>Rawaan Hussien</h1>
+        <p class="role">Regional Communications Manager — GIG Gulf, Dubai</p>
+        <p class="lede">Regional communications lead covering the UAE, Bahrain, Qatar and Oman: internal and external communications, media relations, events run end-to-end, and CSR storytelling with ESG-aligned reporting. Manager of a team of two, with ownership of the communications budget.</p>
+        <div class="contact-row">
+          <a class="primary" href="mailto:rawaantalaat@gmail.com">rawaantalaat@gmail.com</a>
+          <a href="https://www.linkedin.com/in/rawaantalaat" target="_blank" rel="noopener">LinkedIn — /in/rawaantalaat</a>
+          <a href="tel:+971585620901">+971 58-562-0901</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="wrap">
+
+      <div class="stats" aria-label="Key figures">
+        <div class="stat"><div class="num">42% → 67%</div><div class="lbl">Internal engagement / open rate growth in the first quarter at GIG Gulf</div></div>
+        <div class="stat"><div class="num">90+</div><div class="lbl">Internal communications materials produced a year, across 6 channels and 9 departments</div></div>
+        <div class="stat"><div class="num">50+</div><div class="lbl">External communications materials a year, with media and PR agencies on 10 campaigns</div></div>
+        <div class="stat"><div class="num">11+</div><div class="lbl">Events a year, run end-to-end for 200–600 participants across 4 markets</div></div>
+      </div>
+
+      <section aria-labelledby="cases">
+        <h2 id="cases">Case studies</h2>
+        <p class="section-intro">Three areas of work at GIG Gulf, and what they delivered.</p>
+
+        <article class="case">
+          <h3>Regional internal communications &amp; newsletters</h3>
+          <p class="sub">Intranet, newsletters and multi-department communications</p>
+          <p>I manage and produce more than 90 internal communications materials a year across 6 channels for 9 departments, including the newsletters and announcements on the SharePoint intranet and through Campaign Monitor. The approach is consistent planning across departments and channels, with content tailored by audience and tracked through open and engagement rates.</p>
+          <div class="result">
+            <div class="big">42% → 67%</div>
+            <div class="txt">Internal engagement / open rate rose from 42% to 67% in the first quarter.</div>
+          </div>
+        </article>
+
+        <article class="case">
+          <h3>External communications, media &amp; campaigns</h3>
+          <p class="sub">Press, campaigns and agency coordination across four markets</p>
+          <p>I manage and produce more than 50 external communications materials a year and manage media and public relations agencies on 10 campaigns across the UAE, Bahrain, Qatar and Oman. Coverage and pickup are tracked systematically, with media monitoring and analysis in Meltwater and CARMA covering pickup, reach and sentiment by market and campaign.</p>
+          <div class="result">
+            <div class="big">More pickup</div>
+            <div class="txt">Increased media pickup with more organic coverage across all four markets.</div>
+          </div>
+        </article>
+
+        <article class="case">
+          <h3>Events, CSR &amp; storytelling</h3>
+          <p class="sub">Events, and ESG-aligned CSR storytelling</p>
+          <p>I manage and organise a minimum of 7 internal and 4 external events a year, for 200–600 participants, end-to-end — planning, logistics and on-the-day delivery — and manage CSR events and initiatives across 4 entities, as well as CSR communications internally and externally, with ESG-aligned reporting. Events and CSR activity become clear narratives for internal and external audiences, linking activity to outcomes in reporting.</p>
+          <div class="result">
+            <div class="big">200–600</div>
+            <div class="txt">Participants per event, from planning and logistics through to on-the-day management, promotion and follow-up coverage.</div>
+          </div>
+        </article>
+      </section>
+
+      <section aria-labelledby="work">
+        <h2 id="work">Selected work</h2>
+        <p class="section-intro">Published coverage, speaking, awards, events and CSR work — each item links to the post on LinkedIn.</p>
+
+        <div class="work-grid">
+          <div class="work-group">
+            <h3>Features &amp; interviews</h3>
+            <ul>
+              <li><a href="https://www.linkedin.com/posts/giggulf-forbesmiddleeast-businessresilience-ugcPost-7531666998892818432-jApL/" target="_blank" rel="noopener">Forbes Middle East <span class="arrow">→</span></a></li>
+              <li><a href="https://www.linkedin.com/posts/giggulf-gigoman-insurance-ugcPost-7518578473574285315-c5KI/" target="_blank" rel="noopener">Al Maal W Al Masaref Magazine <span class="arrow">→</span></a></li>
+              <li><a href="https://www.linkedin.com/posts/giggulf-bahrain-futureoffinance-ugcPost-7508500621441019905-qX3Y/" target="_blank" rel="noopener">The Business Year — Ahmed A.M. Sayed Marhamat Jahromi <span class="arrow">→</span></a></li>
+              <li><a href="https://www.linkedin.com/posts/giggulf-bahrain-digitaltransformation-share-7452964054656114688-oIxq/" target="_blank" rel="noopener">The Business Year — Bruno Fonseca <span class="arrow">→</span></a></li>
+            </ul>
+          </div>
+
+          <div class="work-group">
+            <h3>Speaking</h3>
+            <ul>
+              <li><a href="https://www.linkedin.com/posts/forbesmiddleeast-giggulf-riskmanagement-share-7530594173565952000-Wfsm/" target="_blank" rel="noopener">Forbes Middle East Future Growth Nexus Summit <span class="arrow">→</span></a></li>
+              <li><a href="https://www.linkedin.com/posts/giggulf-dubaieye-weatherready-ugcPost-7530928374853169152-upZa/" target="_blank" rel="noopener">Dubai Eye <span class="arrow">→</span></a></li>
+            </ul>
+            <h3 style="margin-top:20px;">Awards I worked on</h3>
+            <ul>
+              <li><a href="https://www.linkedin.com/posts/menaiiawards-menainsuranceexcellence-insuranceawards-ugcPost-7289538435076222976-s4lJ/" target="_blank" rel="noopener">MENA II Awards 2025 — Health Insurer of the Year <span class="arrow">→</span></a></li>
+              <li><a href="https://www.linkedin.com/posts/giggulf-menaiiawards2026-menaiiawards-ugcPost-7425507014350409730-pqtJ/" target="_blank" rel="noopener">MENA II Awards 2026 — Digital Transformation &amp; Personal Lines <span class="arrow">→</span></a></li>
+            </ul>
+          </div>
+
+          <div class="work-group wide">
+            <h3>Events</h3>
+            <ul class="cols">
+              <li><a href="https://www.linkedin.com/posts/giggulf-uae-vipbrokerevent2026-ugcPost-7422132719779950592-SpPm/" target="_blank" rel="noopener">2026 VIP Brokers Event, UAE <span class="arrow">→</span></a></li>
+              <li><a href="https://www.linkedin.com/posts/giggulf-oman-vipbrokersevent-ugcPost-7521096464677343233-2_4i/" target="_blank" rel="noopener">2026 VIP Brokers Event, Oman <span class="arrow">→</span></a></li>
+              <li><a href="https://www.linkedin.com/posts/giggulf-bahrain-giggulfvipbrokersevent-ugcPost-7529057673690902528-GUls/" target="_blank" rel="noopener">2026 VIP Brokers Event, Bahrain <span class="arrow">→</span></a></li>
+              <li><a href="https://www.linkedin.com/posts/giggulf-qatar-vipbrokersevent-ugcPost-7530904277280694272-3q6P/" target="_blank" rel="noopener">2026 VIP Brokers Event, Qatar <span class="arrow">→</span></a></li>
+              <li><a href="https://www.linkedin.com/posts/giggulfhealthcareconnect-giggulf-healthcare-ugcPost-7520375201763770368-LPPv/" target="_blank" rel="noopener">2026 Healthcare Broker Connect <span class="arrow">→</span></a></li>
+              <li><a href="https://www.linkedin.com/posts/giggulf-uae-2025vipbrokersevent-ugcPost-7285567274814500866-NgQa/" target="_blank" rel="noopener">2025 VIP Brokers Event, Dubai <span class="arrow">→</span></a></li>
+              <li><a href="https://www.linkedin.com/posts/giggulf-2025vipbrokersevent-bahrain-ugcPost-7295771989925937152-9HWQ/" target="_blank" rel="noopener">2025 VIP Brokers Event, Bahrain <span class="arrow">→</span></a></li>
+              <li><a href="https://www.linkedin.com/posts/giggulf-qatar-2025vipbrokersevent-ugcPost-7297558673751465984-OBu3/" target="_blank" rel="noopener">2025 VIP Brokers Event, Qatar <span class="arrow">→</span></a></li>
+              <li><a href="https://www.linkedin.com/posts/giggulf-oman-2025vipbrokersevent-ugcPost-7297844825213558784-1cEp/" target="_blank" rel="noopener">2025 VIP Brokers Event, Oman <span class="arrow">→</span></a></li>
+              <li><a href="https://www.linkedin.com/posts/giggulf-giggulfrackettournament-dubai-ugcPost-7383399854607245314-lSkr/" target="_blank" rel="noopener">2025 Racket Tournament <span class="arrow">→</span></a></li>
+              <li><a href="https://www.linkedin.com/posts/giggulf-funday-qatar-ugcPost-7403772155026485248-SLV8/" target="_blank" rel="noopener">2025 Fun Day, Qatar <span class="arrow">→</span></a></li>
+              <li><a href="https://www.linkedin.com/posts/giggulf-bahrain-funday-ugcPost-7407665236880711680-mjFO/" target="_blank" rel="noopener">2025 Fun Day, Bahrain <span class="arrow">→</span></a></li>
+              <li><a href="https://www.linkedin.com/posts/giggulf-funday-uae-ugcPost-7400126834547277824-dqNh/" target="_blank" rel="noopener">2025 Fun Day, UAE <span class="arrow">→</span></a></li>
+            </ul>
+          </div>
+
+          <div class="work-group">
+            <h3>CSR</h3>
+            <ul>
+              <li><a href="https://www.linkedin.com/posts/giggulf-worldyouthday-youthempowerment-ugcPost-7493236217388605440-IW7i/" target="_blank" rel="noopener">World Youth Day 2026 <span class="arrow">→</span></a></li>
+              <li><a href="https://www.linkedin.com/posts/giggulf-internationalyouthday-youthleadership-ugcPost-7361358277479165953-r58s/" target="_blank" rel="noopener">International Youth Day 2025 — AIESEC <span class="arrow">→</span></a></li>
+              <li><a href="https://www.linkedin.com/posts/giggulf-uae-alnoorcentre-ugcPost-7419338224453664769-jeyN/" target="_blank" rel="noopener">Al Noor Walk for Inclusion 2026 <span class="arrow">→</span></a></li>
+            </ul>
+          </div>
+
+          <div class="work-group">
+            <h3>Sponsorships</h3>
+            <ul>
+              <li><a href="https://www.linkedin.com/posts/giggulf-dubaiirish-community-ugcPost-7533075986477924352-TTj6/" target="_blank" rel="noopener">Dubai Irish Football Club <span class="arrow">→</span></a></li>
+              <li><a href="https://www.linkedin.com/posts/giggulf-bahrain-eobahrain-ugcPost-7530571848103895041-VW8k/" target="_blank" rel="noopener">EO Bahrain <span class="arrow">→</span></a></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section aria-labelledby="experience">
+        <h2 id="experience">Experience</h2>
+        <p class="section-intro">7+ years across communications, events, CSR/ESG and digital channels in the UAE and Egypt.</p>
+
+        <div class="job">
+          <div class="when">Sep 2023 — Present</div>
+          <div>
+            <h3>Regional Communications Manager</h3>
+            <div class="org">GIG Gulf — Dubai, UAE</div>
+            <p>Regional internal and external communications across the UAE, Bahrain, Qatar and Oman; team of two and the communications budget; events, CSR and media/agency management as detailed above.</p>
+          </div>
+        </div>
+
+        <div class="job">
+          <div class="when">Jan 2021 — Aug 2023</div>
+          <div>
+            <h3>Media &amp; Broadcast Communications Coordinator</h3>
+            <div class="org">MBC Group — Dubai, UAE</div>
+            <p>Channel schedules and daily logs with 100% accuracy; sponsorship and commercial bookings; liaison between sales, planning, brand management and media agencies.</p>
+          </div>
+        </div>
+
+        <div class="job">
+          <div class="when">Nov 2019 — Dec 2020</div>
+          <div>
+            <h3>Digital Marketing &amp; E-commerce Specialist</h3>
+            <div class="org">Marina Pharmacy Group — Dubai, UAE</div>
+            <p>Managed online inventory for 800 products across platforms, reducing item replacements by 50% in the first month; customer satisfaction up 48% and sales up 15% through promotion and stock analysis.</p>
+          </div>
+        </div>
+
+        <div class="job">
+          <div class="when">May 2019 — Nov 2019</div>
+          <div>
+            <h3>Marketing &amp; Internal Communications Coordinator</h3>
+            <div class="org">Teleperformance — Dubai, UAE</div>
+            <p>Worksite rebrand and internal portal — portal traffic up 75%; internal and external events; projects delivered 15% under budget.</p>
+          </div>
+        </div>
+
+        <div class="job">
+          <div class="when">Aug 2018 — May 2019</div>
+          <div>
+            <h3>Marketing &amp; Events Specialist</h3>
+            <div class="org">Andalusia Group for Medical Services — Alexandria, Egypt</div>
+            <p>Social media and events for hospital services; 15 events organised; customer base grew 20% in one month through direct campaigns.</p>
+          </div>
+        </div>
+
+        <div class="job">
+          <div class="when">Jun 2015 — Feb 2017</div>
+          <div>
+            <h3>Social Media &amp; Community Engagement Specialist</h3>
+            <div class="org">Ruby Red Garment — Alexandria, Egypt</div>
+            <p>All social channels managed end-to-end; brand awareness increased 37% in the first quarter through social and digital activity.</p>
+          </div>
+        </div>
+      </section>
+
+      <section aria-labelledby="skills">
+        <h2 id="skills">Skills, tools &amp; languages</h2>
+        <p class="section-intro">BA in Business Administration and Marketing, Alexandria University (2018). Advanced Google Analytics certification; Adobe Photoshop, Illustrator and InDesign certifications (KHDA accredited).</p>
+
+        <div class="skills-grid">
+          <div class="skill-box">
+            <h3>Core skills</h3>
+            <div class="chips">
+              <span class="chip">Internal communications</span>
+              <span class="chip">External communications</span>
+              <span class="chip">Media relations</span>
+              <span class="chip">Event management</span>
+              <span class="chip">CSR &amp; ESG reporting</span>
+              <span class="chip">Stakeholder &amp; agency management</span>
+              <span class="chip">Team &amp; budget management</span>
+              <span class="chip">Digital channels</span>
+            </div>
+          </div>
+          <div class="skill-box">
+            <h3>Tools</h3>
+            <div class="chips">
+              <span class="chip">Meltwater</span>
+              <span class="chip">CARMA</span>
+              <span class="chip">SharePoint</span>
+              <span class="chip">Campaign Monitor</span>
+              <span class="chip">Canva</span>
+              <span class="chip">Adobe Creative Suite</span>
+              <span class="chip">Google Analytics</span>
+              <span class="chip">Microsoft 365</span>
+              <span class="chip">P2P procurement</span>
+            </div>
+          </div>
+          <div class="skill-box">
+            <h3>Languages</h3>
+            <ul>
+              <li>Arabic — native</li>
+              <li>English — fluent</li>
+              <li>French — intermediate</li>
+              <li>German — A2 (elementary)</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer>
+      <div class="wrap footer-inner">
+        <h2>Get in touch</h2>
+        <p>Based in Dubai, UAE. For roles, collaborations or a full CV, reach me by email or on LinkedIn.</p>
+        <div class="contact-row" style="padding-bottom:0;">
+          <a class="primary" href="mailto:rawaantalaat@gmail.com">rawaantalaat@gmail.com</a>
+          <a href="https://www.linkedin.com/in/rawaantalaat" target="_blank" rel="noopener">LinkedIn — /in/rawaantalaat</a>
+          <a href="tel:+971585620901">+971 58-562-0901</a>
+        </div>
+      </div>
+    </footer>
+
+  </body>
+</html>
